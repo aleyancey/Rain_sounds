@@ -33,13 +33,12 @@ ENV/
 *.swp
 *.swo
 
-# Data
-data/raw/
-data/processed/
-data/visualizations/
-*.wav
-*.mp3
-*.flac
+# Data - exclude large files but keep structure
+data/raw/rain_sounds/*.wav
+data/raw/rain_sounds/*.mp3
+data/processed/sound_samples/*.wav
+data/processed/sound_samples/*.mp3
+data/visualizations/spectrograms/*.png
 *.npz
 
 # Models

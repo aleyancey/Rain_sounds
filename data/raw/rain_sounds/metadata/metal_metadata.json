@@ -1,0 +1,82 @@
+[
+  {
+    "id": 259602,
+    "name": "electric passenger train passing MS 141124_0464.wav",
+    "surface_type": "metal",
+    "duration": 42.72,
+    "tags": [
+      "ambiance",
+      "ambience",
+      "ambient",
+      "atmos",
+      "atmosphere",
+      "background",
+      "background-noise",
+      "calm",
+      "city",
+      "electrical-passenger-train",
+      "evening",
+      "field-recording",
+      "general-noise",
+      "junction",
+      "metal",
+      "night",
+      "noise",
+      "railway",
+      "rain",
+      "soundscape",
+      "street",
+      "town",
+      "traffic",
+      "train",
+      "wheels",
+      "white-noise"
+    ],
+    "description": "Electric train passing over junction on 40-50km.\r\n\r\nRecorded: opposite 'Verkade Fabriek', Parralelweg, 's-Hertogenbosch (Den Bosch), the Netherlands (Holland), Europe. Date time: November 24th 2014, 9.30-9.45 pm, winter.\r\n\r\nWeather: wind 1bft S, clear scy, temp 5c,\r\n\r\nGear chain: Rode NT4 XY (fore sides left and right) and a Rode NTG-1 shotgun (for mid-signal) in Rode Blimp > Sound Devices 302 (coder for <b>MS-recording</b> >Tascam dr-100 Mk2.\r\nThis strange MS-setup is developed by me to make it possible to make wide stereo recordings on a distance. \r\nThis is a MS (mid-side)-recording is encoded in STEREO Left-Right, so you can encode it to MONO without losing quality of sound.\r\n\r\nWhen you use this sound it would be nice if you spent a voluntarily donation to freesound.  \r\n<b>YOU ALWAYS HAVE TO CREDIT/ATTRIBUTE</b> me (klankbeeld) and freesound.org in your work if you use this sound.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "username": "klankbeeld",
+    "search_term": "rain metal"
+  },
+  {
+    "id": 274571,
+    "name": "RainInTheCity.flac",
+    "surface_type": "metal",
+    "duration": 62.112,
+    "tags": [
+      "ambiance",
+      "ambience",
+      "ambient",
+      "atmosphere",
+      "cars",
+      "city",
+      "field-recording",
+      "noise",
+      "rain",
+      "soundscape"
+    ],
+    "description": "Sound of rain in the city. Noise of cars. Raindrops on metal cover. People speaks.\r\nRecorded: may, 2015\r\nRecorder: Tascam DR-40",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "username": "Zabuhailo",
+    "search_term": "rain metal"
+  },
+  {
+    "id": 349251,
+    "name": "Water drops into a metallic bowl.wav",
+    "surface_type": "metal",
+    "duration": 49.452,
+    "tags": [
+      "Bowl",
+      "Bubbles",
+      "Drops",
+      "Metal",
+      "Rain",
+      "Splash",
+      "Water",
+      "Wet"
+    ],
+    "description": "Sample of a flurry of water drops falling into a large, metallic bowl. Recording made using a pair of AKG C451Bs and an Apogee Mini-ME.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "username": "InSintesi",
+    "search_term": "rain metal"
+  }
+]
